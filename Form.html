@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <!--Don't use secure info like passwords using GET, use POST-->
+    <form action="action_page.php" method="POST">
+
+        <div>
+            <label for="fname">firstname:</label>
+            <input type="text" id="fname" name="fname" name="fname" placeholder="Spongebob" required>
+        </div>
+
+        <br>
+
+        <div>
+            <label for="lname">lastname:</label>
+            <input type="text" id="lname" name="lname" name="lname" placeholder="Squarepants" required>
+        </div>
+
+        <br>
+
+        <div>
+            <!--types: date, number, tel, email, quantity, radio (Mr. Mrs. Dr.) for radio, set name to the same thing to select only one option-->
+            <label for="pass">password:</label>
+            <input type="password" id="pass" maxlength="12" required>
+        </div>
+
+        <br>
+
+        <div>
+            <input type="reset">
+        </div>
+
+         <br>
+
+        <div>
+            <input type="submit">
+        </div>
+
+        <br>
+
+        <div>
+
+            <label for="subscribe">subscribe:</label>
+            <input type="checkbox" id="subscribe" name="subscribe"
+
+        </div>
+
+    </form>
+
+</body>
+</html>

@@ -1,0 +1,27 @@
+body{
+    background-color: black;
+}
+
+h1{
+    color: white;
+    font-family: "press Start 2P", "consolas", sans-serif;
+}
+p{
+    background-color: gray; 
+    color: white;
+    font-family: "consolas", sans-serif;
+    font-style: italic;
+    font-weight: bold;
+    text-decoration: cyan dotted underline;
+    font-size: 18px;
+}
+#p1{
+    color: tomato;
+}
+.odd{
+    color: red;
+}
+.even{
+    color: blue;
+}
+

@@ -1,0 +1,16 @@
+body{
+    background: linear-gradient(to up,skyblue, lightgreen);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+h1{
+    background: linear-gradient(to right,skyblue, lightgreen);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+p{
+    background: linear-gradient(to left,skyblue, lightgreen);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}

@@ -1,0 +1,122 @@
+body {
+    margin: 0px;
+    background-image: url("calyback.JPG");
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: center;
+    background-size: cover;
+}
+
+.title-box{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    color: white;
+    font-family: "Bitcount Grid Single", "consolas";
+    border: 5px linear-gradient;
+    width: 100%;
+    height: 100px;
+    text-align: center;
+    background: linear-gradient(to left,#d369f0, #f7da31);
+
+    margin-left: auto;
+    margin-right: auto;
+}
+.icon{
+    width: 120px;
+    height: 120px;
+}
+.label-text{
+    font-size: 80px;
+}
+#p1{
+    color: white;
+    font-family: "consolas", sans-serif;
+    text-decoration-line: underline;
+    text-decoration-style: wavy;
+    text-decoration-color: currentColor;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 4px;
+}
+p{
+    background: linear-gradient(to right,#d369f0, #f7da31);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    color: white;
+    font-family: "consolas", sans-serif;
+    font-style: italic;
+    font-weight: bold;
+    text-decoration: cyan dotted underline;
+    font-size: 30px;
+}
+#CalyName{
+    color: #f7da31;
+    font-family: "Princess Sofia", sans-serif;
+    font-size: 60px;
+    background-color: #d369f0;
+}
+#FirstCalyImage{
+    float: left;
+    margin-right: 20px;
+}
+#SecondCalyImage{
+    clear: left;
+    display: block;
+    margin-top: 20px;
+}
+#MotzyName{
+    color: #d369f0;
+    font-family: "Creepster", sans-serif;
+    font-size: 60px;
+    background-color:#f7da31;
+}
+.intro{
+    font-family: "Merriweather", "consolas";
+    font-size: 22px;
+}
+#crew{
+    border: 5px linear-gradient;
+    width: 800px;
+    height: 150px;
+    font-size: 60px;
+    text-align: center;
+    background: linear-gradient(to bottom,#d369f0, #f7da31);
+    font-family: "Momo Signature", sans-serif;
+
+    margin-left: auto;
+    margin-right: auto;
+}
+h2 {
+    background: linear-gradient(to bottom,#d369f0, #f7da31);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    color: white;
+    font-family: "consolas", sans-serif;
+}
+h3{
+    color: white;
+    font-family: "consolas", sans-serif;
+}
+#test{
+    color: white;
+    font-family: "consolas", sans-serif;
+    font-weight: bold;
+    font-size: 16px;
+    border-style:solid;
+    border-width: 5px;
+    border-color: #d369f0;
+    border-radius: 10px;
+    padding: 20px;
+    background: linear-gradient(to top,#d369f0, #f7da31);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    color: white;
+    font-family: "consolas", sans-serif;
+}
+#dogs{
+    font-size: 40px;
+}
+
